@@ -466,6 +466,17 @@ a.out .ar{font-size:.85em;margin-left:.15em}
   .nets figcaption{width:300%}
   .t-detect .edge img{object-fit:cover;object-position:right}
 }
+
+/* screenshots on black: softer */
+.win img,.edge img,.nets img,.hero-shot img,.trio .ph img,.lx-shots img{filter:brightness(.84) saturate(.96);transition:filter .5s var(--ease)}
+.win:hover img,.tile:hover .edge img,.tile:hover .nets img,.hero-shot:hover img,.trio figure:hover img{filter:none}
+.win{box-shadow:0 0 0 1px rgba(255,255,255,.09),0 40px 90px -40px rgba(0,0,0,.95)!important}
+.t-detect .edge,.t-audio .edge,.t-shifts .edge{-webkit-mask:linear-gradient(180deg,#000 55%,transparent 100%);mask:linear-gradient(180deg,#000 55%,transparent 100%)}
+.tile{background:linear-gradient(180deg,#151517 0%,#0c0c0d 100%)}
+.shot-link{display:block;border-radius:14px}
+.shot-link .win{transition:transform .5s var(--ease)}
+.shot-link:hover .win{transform:translateY(-4px)}
+.shot-link:focus-visible{outline:2px solid #ff6a2b;outline-offset:4px}
 </style>
 </head>
 <body>
@@ -700,9 +711,9 @@ a.out .ar{font-size:.85em;margin-left:.15em}
       <p class="lede rv d2">The museum’s website: exhibitions, full-screen video and visit planning, in several languages.</p>
     </div>
     <div class="gugg-stage">
-      <figure class="rv"><div class="win"><img src="gugg-hero.jpg" width="800" height="500" alt="Guggenheim Bilbao home page with full-screen video" loading="lazy" decoding="async"></div>
+      <figure class="rv"><a class="shot-link" href="https://www.guggenheim-bilbao.eus" target="_blank" rel="noopener" aria-label="Open guggenheim-bilbao.eus"><div class="win"><img src="gugg-hero.jpg" width="800" height="500" alt="Guggenheim Bilbao home page with full-screen video" loading="lazy" decoding="async"></div></a>
         <figcaption class="cap"><b>Home.</b> Full-screen video.</figcaption></figure>
-      <figure class="rv d1"><div class="win"><img src="gugg-page.jpg" width="800" height="500" alt="Exhibition page: In situ: Zadie Xa" loading="lazy" decoding="async"></div>
+      <figure class="rv d1"><a class="shot-link" href="https://www.guggenheim-bilbao.eus" target="_blank" rel="noopener" aria-label="Open guggenheim-bilbao.eus"><div class="win"><img src="gugg-page.jpg" width="800" height="500" alt="Exhibition page: In situ: Zadie Xa" loading="lazy" decoding="async"></div></a>
         <figcaption class="cap"><b>Exhibitions.</b> Every show, in detail.</figcaption></figure>
     </div>
   </div>
@@ -722,11 +733,11 @@ a.out .ar{font-size:.85em;margin-left:.15em}
     <div class="jr-grid">
       <p class="statement rv">A portfolio site for a BAFTA-winning sound mixer. <span class="dim">99 credits with their trailers, his story and his recording setup.</span></p>
       <div class="jr-stage">
-        <figure class="main rv"><div class="win"><img src="jr-site.jpg" width="800" height="540" alt="jrsound.com home page featuring Bridgerton" loading="lazy" decoding="async"></div></figure>
+        <figure class="main rv"><a class="shot-link" href="https://jrsound.com" target="_blank" rel="noopener" aria-label="Open jrsound.com"><div class="win"><img src="jr-site.jpg" width="800" height="540" alt="jrsound.com home page featuring Bridgerton" loading="lazy" decoding="async"></div></a></figure>
         <div class="jr-row">
-          <figure class="rv"><div class="win sm"><img src="jr-credits.jpg" width="800" height="500" alt="Credits page" loading="lazy" decoding="async"></div><figcaption class="cap"><b>Credits.</b> <span>99 trailers.</span></figcaption></figure>
-          <figure class="rv d1"><div class="win sm"><img src="jr-awards.jpg" width="800" height="500" alt="Awards page" loading="lazy" decoding="async"></div><figcaption class="cap"><b>Awards.</b></figcaption></figure>
-          <figure class="rv d2"><div class="win sm"><img src="jr-about.jpg" width="800" height="500" alt="About page with his story" loading="lazy" decoding="async"></div><figcaption class="cap"><b>About.</b> <span>His story.</span></figcaption></figure>
+          <figure class="rv"><a class="shot-link" href="https://jrsound.com" target="_blank" rel="noopener" aria-label="Open jrsound.com"><div class="win sm"><img src="jr-credits.jpg" width="800" height="500" alt="Credits page" loading="lazy" decoding="async"></div></a><figcaption class="cap"><b>Credits.</b> <span>99 trailers.</span></figcaption></figure>
+          <figure class="rv d1"><a class="shot-link" href="https://jrsound.com" target="_blank" rel="noopener" aria-label="Open jrsound.com"><div class="win sm"><img src="jr-awards.jpg" width="800" height="500" alt="Awards page" loading="lazy" decoding="async"></div></a><figcaption class="cap"><b>Awards.</b></figcaption></figure>
+          <figure class="rv d2"><a class="shot-link" href="https://jrsound.com" target="_blank" rel="noopener" aria-label="Open jrsound.com"><div class="win sm"><img src="jr-about.jpg" width="800" height="500" alt="About page with his story" loading="lazy" decoding="async"></div></a><figcaption class="cap"><b>About.</b> <span>His story.</span></figcaption></figure>
         </div>
       </div>
     </div>
