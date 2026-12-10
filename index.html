@@ -440,9 +440,8 @@ a:hover .ar{transform:translate(2px,-2px)}
 .t-plan .win::before{display:none}.t-plan .win{border-radius:12px 0 0 0}
 .t-audio .edge img{width:640px}
 .mairu .hero-shot{max-width:920px}.hero-shot img{border-radius:30px}
-.trio .ph{aspect-ratio:16/10;border-radius:16px;background:#fff}
-.trio .ph img{object-fit:cover}
-.trio figure:nth-child(2) .ph img{object-position:0 0}
+.trio .ph{aspect-ratio:800/540;border-radius:0;background:none;overflow:visible}
+.trio .ph img{object-fit:contain;object-position:50% 50%}
 .inl{display:flex;flex-wrap:wrap;gap:.15em .6em}.inl li::after{display:none!important}
 .stack .inl{gap:.3em 1.2em}
 .hero-links{font-size:17px}
@@ -468,7 +467,7 @@ a.out .ar{font-size:.85em;margin-left:.15em}
 }
 
 /* screenshots on black: softer */
-.win img,.edge img,.nets img,.hero-shot img,.trio .ph img,.lx-shots img{filter:brightness(.84) saturate(.96);transition:filter .5s var(--ease)}
+.win img,.edge img,.nets img,.hero-shot img,.lx-shots img{filter:brightness(.84) saturate(.96);transition:filter .5s var(--ease)}
 .win:hover img,.tile:hover .edge img,.tile:hover .nets img,.hero-shot:hover img,.trio figure:hover img{filter:none}
 .win{box-shadow:0 0 0 1px rgba(255,255,255,.09),0 40px 90px -40px rgba(0,0,0,.95)!important}
 .t-detect .edge,.t-audio .edge,.t-shifts .edge{-webkit-mask:linear-gradient(180deg,#000 55%,transparent 100%);mask:linear-gradient(180deg,#000 55%,transparent 100%)}
@@ -690,11 +689,11 @@ a.out .ar{font-size:.85em;margin-left:.15em}
     <h2 class="h2 rv" id="car">Capture. Act. Report.</h2>
     <div class="hero-shot rv"><img src="mairu-app.jpg" width="1600" height="1021" alt="Mairu on a tablet: calendars, checklists, tasks and dashboards" loading="lazy" decoding="async"></div>
     <div class="trio">
-      <figure class="rv"><div class="ph"><img src="mairu-capture.jpg" width="774" height="473" alt="A checklist on a tablet next to a machine" loading="lazy" decoding="async"></div>
+      <figure class="rv"><div class="ph"><img src="mairu-capture.webp" width="774" height="473" alt="A checklist on a tablet next to a machine" loading="lazy" decoding="async"></div>
         <figcaption><h3>Capture.</h3><p>Checklists and real-time data.</p></figcaption></figure>
-      <figure class="rv d1"><div class="ph"><img src="mairu-act.jpg" width="800" height="544" alt="A new task notification for a line operator" loading="lazy" decoding="async"></div>
+      <figure class="rv d1"><div class="ph"><img src="mairu-act.webp" width="800" height="538" alt="A new task notification for a line operator" loading="lazy" decoding="async"></div>
         <figcaption><h3>Act.</h3><p>Incidents and stock.</p></figcaption></figure>
-      <figure class="rv d2"><div class="ph"><img src="mairu-report.jpg" width="767" height="473" alt="An automatic report with charts" loading="lazy" decoding="async"></div>
+      <figure class="rv d2"><div class="ph"><img src="mairu-report.webp" width="767" height="473" alt="An automatic report with charts" loading="lazy" decoding="async"></div>
         <figcaption><h3>Report.</h3><p>Automatic reports.</p></figcaption></figure>
     </div>
     <dl class="clients rv"><dt>Mairu is used by</dt><dd><ul class="inl"><li>Pepsi</li> <li>Unilever</li> <li>ABB</li> <li>Schweppes</li> <li>Suntory</li> <li>Campofrío</li> <li>Fagor</li> <li>Torrent</li> <li>Vintae</li></ul></dd></dl>
