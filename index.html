@@ -144,8 +144,7 @@ a:hover .ar{transform:translate(2px,-2px)}
 .amx-open .byline b{color:#f5f5f7;font-weight:500}
 .amx-open .art{position:relative;align-self:stretch;min-height:100%}
 .amx-open .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;
-  -webkit-mask:linear-gradient(90deg,transparent 0,#000 30%),linear-gradient(0deg,transparent 0,#000 30%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent 0,#000 30%) intersect,linear-gradient(0deg,transparent 0,#000 30%);mask-composite:intersect}
-.amx-open .art img{-webkit-mask:linear-gradient(90deg,transparent 0,#000 30%),linear-gradient(0deg,transparent 0,#000 30%,#000 80%,transparent 100%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent 0,#000 30%) intersect,linear-gradient(0deg,transparent 0,#000 30%,#000 80%,transparent 100%);mask-composite:intersect}
+  -webkit-mask:linear-gradient(90deg,transparent 0,#000 30%),linear-gradient(0deg,transparent 0,#000 30%,#000 80%,transparent 100%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent 0,#000 30%) intersect,linear-gradient(0deg,transparent 0,#000 30%,#000 80%,transparent 100%);mask-composite:intersect}
 
 /* ============ AMX FEATURES ============ */
 .feat{padding:var(--sec) 0}
@@ -163,7 +162,7 @@ a:hover .ar{transform:translate(2px,-2px)}
 .edge{margin:auto calc(-1*var(--tp)) calc(-1*var(--tp)) 0;padding-top:40px;overflow:hidden}
 .edge img{max-width:none;border-top-left-radius:12px;box-shadow:0 0 0 1px rgba(0,0,0,.07),0 20px 50px -20px rgba(0,0,0,.25)}
 .t-detect .edge img{width:800px}
-.t-measure .edge img{width:640px}
+.t-measure .edge img{width:1100px}
 .t-shifts .edge img{width:900px}
 .t-audio .media{flex:1;display:flex;align-items:center;justify-content:center;margin-top:36px}
 .t-audio .media img{width:100%;max-width:460px;border-radius:16px;box-shadow:0 0 0 1px rgba(0,0,0,.05),0 30px 60px -24px rgba(0,0,0,.25)}
@@ -393,7 +392,7 @@ a:hover .ar{transform:translate(2px,-2px)}
   .nets figcaption{font-size:13px}
   .edge{padding-top:28px}
   .t-detect .edge img{width:680px}
-  .t-measure .edge img{width:560px}
+  .t-measure .edge img{width:900px}
   .t-shifts .edge img{width:800px}
   .steps li{grid-template-columns:1fr;gap:8px;padding-left:36px}
   .stats{grid-template-columns:1fr;gap:24px}
@@ -436,6 +435,37 @@ a:hover .ar{transform:translate(2px,-2px)}
 .clients .inl li:not(:last-child)::after{color:#55555a}
 @media (max-width:900px){.diagram .col .node:not(:first-child)::before,.diagram .n-back::before,.col-c .node::before,.storage .node::before{background:#3a3a3c}}
 .hero-shot img{border-radius:24px}
+
+/* ===== review fixes ===== */
+.t-plan .win::before{display:none}.t-plan .win{border-radius:12px 0 0 0}
+.t-audio .edge img{width:640px}
+.mairu .hero-shot{max-width:920px}.hero-shot img{border-radius:30px}
+.trio .ph{aspect-ratio:16/10;border-radius:16px;background:#fff}
+.trio .ph img{object-fit:cover}
+.trio figure:nth-child(2) .ph img{object-position:0 0}
+.inl{display:flex;flex-wrap:wrap;gap:.15em .6em}.inl li::after{display:none!important}
+.stack .inl{gap:.3em 1.2em}
+.hero-links{font-size:17px}
+.pill{background:rgba(22,22,24,.7)}
+.jr-open h2{font-size:clamp(44px,6.4vw,96px);line-height:.98;letter-spacing:-.046em}
+a.out{color:inherit;border-bottom:1px solid rgba(255,255,255,.25);transition:border-color .25s,color .25s}
+a.out:hover{color:#fff;border-color:#fff}
+a.out .ar{font-size:.85em;margin-left:.15em}
+.eyebrow .sep{padding:0 .5em}
+.scale{position:relative;text-align:center;margin-top:clamp(72px,9vw,140px);padding-top:clamp(40px,5vw,64px);border-top:1px solid #333}
+.scale-n{margin:0;display:flex;justify-content:center;align-items:baseline;gap:.25em;font-family:var(--display);font-weight:700;font-size:clamp(88px,13vw,200px);line-height:.9;letter-spacing:-.06em}
+.scale-n span:not(.ar){background:linear-gradient(180deg,#fff6ec 0%,#ffc08a 30%,#ff7a3a 60%,#ee3d6a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.06em}
+.scale-n .ar{color:#6e6e73;font-weight:400;font-size:.6em}
+.scale-t{margin:20px auto 0;font-size:clamp(19px,1.8vw,24px);line-height:1.35;letter-spacing:-.015em;color:#f5f5f7;max-width:30em}
+.scale-t .dim{color:#a1a1a6}
+@media (max-width:640px){
+  .hero .lede .dim{color:rgba(255,255,255,.82)}
+  .hero-links a{color:#fff}
+  .nets{overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;margin-left:calc(-1*var(--tp));margin-right:calc(-1*var(--tp));padding:0 var(--tp)}
+  .nets img{width:300%;max-width:none}
+  .nets figcaption{width:300%}
+  .t-detect .edge img{object-fit:cover;object-position:right}
+}
 </style>
 </head>
 <body>
@@ -489,7 +519,7 @@ a:hover .ar{transform:translate(2px,-2px)}
       <article class="tile t-audio rv d1">
         <h3 class="h3">Audio.</h3>
         <p class="sub">Turned into subtitles, summaries, questions and ideas.</p>
-        <div class="media"><img src="amx-audio.jpg" width="551" height="308" alt="Audio recordings and the artefacts generated from them" loading="lazy" decoding="async"></div>
+        <div class="edge"><img src="amx-audio.jpg" width="551" height="308" alt="Audio recordings and the artefacts generated from them" loading="lazy" decoding="async"></div>
       </article>
 
       <article class="tile t-plan rv">
@@ -503,7 +533,7 @@ a:hover .ar{transform:translate(2px,-2px)}
       <article class="tile t-measure rv">
         <h3 class="h3">Measure.</h3>
         <p class="sub">Every post, on every network, measured.</p>
-        <div class="edge"><img src="amx-measure-kpi.jpg" width="1010" height="395" alt="Period summary: 811 posts, 105.1M views, 105.1M impressions, and the daily trend" loading="lazy" decoding="async"></div>
+        <div class="edge"><img src="amx-measure-kpis.jpg" width="1600" height="200" alt="Period summary: 811 posts, 105.1M views, 105.1M impressions, 6.6M interactions, 6.3% engagement" loading="lazy" decoding="async"></div>
       </article>
       <article class="tile t-shifts rv d1">
         <h3 class="h3">Shifts.</h3>
@@ -546,7 +576,7 @@ a:hover .ar{transform:translate(2px,-2px)}
         <div class="node n-front"><h3>Front</h3><p>React SPA served by nginx.</p></div>
       </div>
       <div class="col col-b">
-        <div class="node n-back"><h3>Back</h3><p>Gateway that queues jobs and exposes MCP.</p><p class="never">Never runs the AI.</p></div>
+        <div class="node n-back"><h3>Back</h3><p>Gateway that queues jobs and exposes MCP.</p></div>
       </div>
       <div class="col col-c">
         <div class="node"><h3>Worker</h3><p>Runs Claude jobs, up to 6 in parallel.</p></div>
@@ -566,7 +596,6 @@ a:hover .ar{transform:translate(2px,-2px)}
       <p class="rv d1"><b>Social-network credentials never reach the browser.</b></p>
     </div>
 
-    <dl class="role rv"><dt>My role</dt><dd>Product, design, architecture, code, sales and rollout.</dd></dl>
   </div>
 </section>
 
@@ -582,6 +611,10 @@ a:hover .ar{transform:translate(2px,-2px)}
       <div class="stat rv d2"><b>811</b><span>Posts</span></div>
     </div>
     <p class="foot rv">Brand: UnoTV. The platform serves seven brands.</p>
+    <div class="scale rv">
+      <p class="scale-n"><span>120</span><span class="ar" aria-hidden="true">→</span><span>2</span></p>
+      <p class="scale-t">The work of 120 people, now done by 2. <span class="dim">Automated news production, from deep research to web and social.</span></p>
+    </div>
   </div>
 </section>
 
@@ -589,7 +622,7 @@ a:hover .ar{transform:translate(2px,-2px)}
 <section class="latxa light" aria-labelledby="latxa">
   <div class="wrap">
     <div class="lx-head">
-      <p class="eyebrow rv">Keni Engineering × HiTZ Center, UPV/EHU</p>
+      <p class="eyebrow rv">Keni Engineering × HiTZ Center, UPV/EHU<span class="sep" aria-hidden="true">·</span><a class="out" href="https://latxa.hitz.eus" target="_blank" rel="noopener">latxa.hitz.eus<span class="ar" aria-hidden="true">↗</span></a></p>
       <h2 class="case-h rv d1" id="latxa">Latxa. <span class="dim">An open language model for&nbsp;Basque.</span></h2>
       <p class="byline rv d2"><span>My role:</span> Consulting through Keni Engineering, for HiTZ&nbsp;Center.</p>
       <p class="lede rv d2">Like ChatGPT, but built for the language and its&nbsp;culture.</p>
@@ -633,7 +666,7 @@ a:hover .ar{transform:translate(2px,-2px)}
     <img src="mairu-wide.jpg" width="1600" height="1300" alt="A worker on the factory floor using Mairu on a tablet" loading="lazy" decoding="async">
   </picture>
   <div class="wrap">
-    <p class="eyebrow rv">Keni Engineering × Mairu</p>
+    <p class="eyebrow rv">Keni Engineering × Mairu<span class="sep" aria-hidden="true">·</span><a class="out" href="https://mairu.digital" target="_blank" rel="noopener">mairu.digital<span class="ar" aria-hidden="true">↗</span></a></p>
     <h2 class="case-h rv d1" id="mairu">Mairu. <span class="dim">The factory floor, without&nbsp;paper.</span></h2>
     <p class="byline rv d2"><span>My role:</span> Built with Mairu through Keni Engineering.</p>
     <p class="lede rv d2">A no-code app that replaces paper in factories.</p>
@@ -661,8 +694,8 @@ a:hover .ar{transform:translate(2px,-2px)}
 <section class="gugg" aria-labelledby="gugg">
   <div class="wrap">
     <div class="gugg-head">
-      <p class="eyebrow rv">guggenheim-bilbao.eus</p>
-      <h2 class="case-h rv d1" id="gugg">Guggenheim Museum Bilbao</h2>
+      <p class="eyebrow rv">Website · 2026<span class="sep" aria-hidden="true">·</span><a class="out" href="https://www.guggenheim-bilbao.eus" target="_blank" rel="noopener">guggenheim-bilbao.eus<span class="ar" aria-hidden="true">↗</span></a></p>
+      <h2 class="case-h rv d1" id="gugg">Guggenheim Bilbao. <span class="dim">The museum, online.</span></h2>
       <p class="byline rv d2"><span>My role:</span> Responsible for the 2026 website.</p>
       <p class="lede rv d2">The museum’s website: exhibitions, full-screen video and visit planning, in several languages.</p>
     </div>
@@ -670,7 +703,7 @@ a:hover .ar{transform:translate(2px,-2px)}
       <figure class="rv"><div class="win"><img src="gugg-hero.jpg" width="800" height="500" alt="Guggenheim Bilbao home page with full-screen video" loading="lazy" decoding="async"></div>
         <figcaption class="cap"><b>Home.</b> Full-screen video.</figcaption></figure>
       <figure class="rv d1"><div class="win"><img src="gugg-page.jpg" width="800" height="500" alt="Exhibition page: In situ: Zadie Xa" loading="lazy" decoding="async"></div>
-        <figcaption class="cap"><b>Exhibitions.</b></figcaption></figure>
+        <figcaption class="cap"><b>Exhibitions.</b> Every show, in detail.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -681,7 +714,7 @@ a:hover .ar{transform:translate(2px,-2px)}
     <img class="wave" src="jr-wave.jpg" width="1600" height="1032" alt="" loading="lazy" decoding="async">
     <div class="wrap">
       <h2 class="rv d1" id="jr">John Rodda</h2>
-      <p class="tags rv d2"><span class="url">jrsound.com</span><span class="sep" aria-hidden="true">·</span>Production sound mixer<span class="sep" aria-hidden="true">·</span>BAFTA<span class="sep" aria-hidden="true">·</span>Bridgerton<span class="sep" aria-hidden="true">·</span>Black Mirror</p>
+      <p class="tags rv d2"><a class="url out" href="https://jrsound.com" target="_blank" rel="noopener">jrsound.com<span class="ar" aria-hidden="true">↗</span></a><span class="sep" aria-hidden="true">·</span>Production sound mixer<span class="sep" aria-hidden="true">·</span>BAFTA<span class="sep" aria-hidden="true">·</span>Bridgerton<span class="sep" aria-hidden="true">·</span>Black Mirror</p>
       <p class="byline rv d2"><span>My role:</span> Design and build.</p>
     </div>
   </div>
@@ -691,7 +724,7 @@ a:hover .ar{transform:translate(2px,-2px)}
       <div class="jr-stage">
         <figure class="main rv"><div class="win"><img src="jr-site.jpg" width="800" height="540" alt="jrsound.com home page featuring Bridgerton" loading="lazy" decoding="async"></div></figure>
         <div class="jr-row">
-          <figure class="rv"><div class="win sm"><img src="jr-credits.jpg" width="800" height="500" alt="Credits page" loading="lazy" decoding="async"></div><figcaption class="cap"><b>Credits.</b> <span>99, each with its trailer.</span></figcaption></figure>
+          <figure class="rv"><div class="win sm"><img src="jr-credits.jpg" width="800" height="500" alt="Credits page" loading="lazy" decoding="async"></div><figcaption class="cap"><b>Credits.</b> <span>99 trailers.</span></figcaption></figure>
           <figure class="rv d1"><div class="win sm"><img src="jr-awards.jpg" width="800" height="500" alt="Awards page" loading="lazy" decoding="async"></div><figcaption class="cap"><b>Awards.</b></figcaption></figure>
           <figure class="rv d2"><div class="win sm"><img src="jr-about.jpg" width="800" height="500" alt="About page with his story" loading="lazy" decoding="async"></div><figcaption class="cap"><b>About.</b> <span>His story.</span></figcaption></figure>
         </div>
@@ -725,7 +758,7 @@ a:hover .ar{transform:translate(2px,-2px)}
       <a href="https://www.linkedin.com/in/aneugarte" target="_blank" rel="noopener">LinkedIn<span class="ar" aria-hidden="true">↗</span></a>
       <a href="cv.html">CV<span class="ar" aria-hidden="true">↗</span></a>
     </div>
-    <div class="colophon"><span>aneugarte.com</span></div>
+    <div class="colophon"><span>aneugarte.com</span><span>© 2026 Ane Ugarte</span></div>
   </div>
 </footer>
 
